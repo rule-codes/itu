@@ -1,6 +1,0 @@
-description: "Shared root namespace for ITU Recommendations."
-homepage: "https://rule.codes"
-readme:
-  family: E
-embedded-target: ITU
-class: standard
