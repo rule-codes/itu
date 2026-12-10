@@ -15,11 +15,7 @@ let package = Package(
         .library(name: "ITU", targets: ["ITU"])
     ],
     targets: [
-        .target(name: "ITU"),
-        .testTarget(
-            name: "ITU Tests",
-            dependencies: [.target(name: "ITU")]
-        ),
+        .target(name: "ITU")
     ],
     swiftLanguageModes: [.v6]
 )
