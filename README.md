@@ -1,3 +1,30 @@
 # itu
 
-Shared root namespace for ITU Recommendations. It declares `ITU` and nothing else. The sector packages itu-r and itu-t extend it with `ITU.R` and `ITU.T`, and their series packages (itu-r-bs, itu-r-bt, itu-t-h) with the series that specification packages such as itu-r-bs-1770 extend with a designation (``ITU.R.BS.`1770` ``).
+Shared root namespace for ITU Recommendations.
+
+Class: standard.
+
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/itu", branch: "main")`
+- `.product(name: "ITU", package: "itu")`
+
+## Products
+
+- `ITU` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### ITU
+
+- `ITU` (enum)
