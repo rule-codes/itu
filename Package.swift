@@ -3,7 +3,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "itu",
+    name: "itu-publications",
     platforms: [
         .macOS(.v27),
         .iOS(.v27),

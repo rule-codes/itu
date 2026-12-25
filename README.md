@@ -1,4 +1,4 @@
-# itu
+# itu-publications
 
 Shared root namespace for ITU Recommendations.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/itu", branch: "main")`
-- `.product(name: "ITU", package: "itu")`
+- `.package(url: "https://github.com/rule-codes/itu-publications", branch: "main")`
+- `.product(name: "ITU", package: "itu-publications")`
 
 ## Products
 
